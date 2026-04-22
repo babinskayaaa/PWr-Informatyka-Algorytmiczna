@@ -1,0 +1,91 @@
+V "GNAT Lib v13"
+M P W=b
+P ZX
+
+RN
+RV NO_DIRECT_BOOLEAN_OPERATORS
+RV NO_IO
+
+U mastermind%b		mastermind.adb		11433dac NE OO SU
+W ada%s			ada.ads			ada.ali
+W ada.integer_text_io%s	a-inteio.ads		a-inteio.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+
+D ada.ads		20240521074738 76789da1 ada%s
+D a-except.ads		20240521074738 2a7d8d70 ada.exceptions%s
+D a-inteio.ads		20240521074738 f64b89a4 ada.integer_text_io%s
+D a-ioexce.ads		20240521074738 40018c65 ada.io_exceptions%s
+D a-stream.ads		20240521074738 119b8fb3 ada.streams%s
+D a-string.ads		20240521074738 90ac6797 ada.strings%s
+D a-sttebu.ads		20240521074738 f1ad67a2 ada.strings.text_buffers%s
+D a-stuten.ads		20240521074738 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20240521074738 9eaa38c6 ada.tags%s
+D a-textio.ads		20240521074738 5c2c6153 ada.text_io%s
+D a-tiinio.ads		20240521074738 e58fa6fb ada.text_io.integer_io%s
+D a-unccon.ads		20240521074738 0e9b276f ada.unchecked_conversion%s
+D interfac.ads		20240521074738 15f799c2 interfaces%s
+D i-cstrea.ads		20240521074738 e53d8b8e interfaces.c_streams%s
+D mastermind.adb	20260118164212 bb24d55b mastermind%b
+D system.ads		20240521074738 426dafb8 system%s
+D s-crtl.ads		20240521074738 8a0692f8 system.crtl%s
+D s-exctab.ads		20240521074738 91bef6ef system.exception_table%s
+D s-ficobl.ads		20240521074738 dc5161d4 system.file_control_block%s
+D s-parame.ads		20240904144414 1f39ba92 system.parameters%s
+D s-putima.ads		20240521074738 17291fe4 system.put_images%s
+D s-secsta.ads		20240521074738 578279f5 system.secondary_stack%s
+D s-soflin.ads		20240521074738 df77073e system.soft_links%s
+D s-stache.ads		20240521074738 0b81c1fe system.stack_checking%s
+D s-stalib.ads		20240521074738 1c9580f6 system.standard_library%s
+D s-stoele.ads		20240521074738 ab5468e4 system.storage_elements%s
+D s-stoele.adb		20240521074738 8f5a9db6 system.storage_elements%b
+D s-traent.ads		20240521074738 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20240521074738 fa2a7f59 system.unsigned_types%s
+D s-wchcon.ads		20240521074738 d9032363 system.wch_con%s
+G a e
+G c Z b b [mastermind standard 4 11 none]
+X 1 ada.ads
+16K9*Ada 20e8 15|1r6 1r23 2r6 2r31
+X 3 a-inteio.ads
+18K13*Integer_Text_IO[11|46] 15|2w10 2r35
+X 10 a-textio.ads
+58K13*Text_IO 787e16 15|1w10 1r27
+519U14*Put 15|53s32 55s21 62s21 64s21 137s17 139s17
+566U14*Put_Line 15|57s17 68s25 135s17 141s17
+X 11 a-tiinio.ads
+60U14*Get 15|63s21[3|18] 65s21[3|18]
+83U14*Put 15|53s17[3|18] 55s31[3|18] 138s17[3|18] 140s17[3|18]
+X 15 mastermind.adb
+4U11*Mastermind 4b11 146l5 146t15
+6N5 Total_Codes 10r35 13r25 20r17 43r25 77r37 124r25
+7N5 Max_Attempts 38r19 138r21
+9A10 Code(integer)<integer> 10r51
+10A10 Codes_Array(9A10)<integer> 12r22
+12a5 wszystkie_kody{10A10} 28m21 29m21 30m21 31m21 55r35 85r44 85r77 96r52
+. 96r85
+13a5 mozliwe(boolean) 21m9 44r20 78r32 106m41 125r20
+15i5 idx{integer} 28r36 29r36 30r36 31r36 32m21 32r28
+16i5 proba{integer} 38r11 39m9 39r18 53r21
+17b5 zgadniete{boolean} 38r40 69m25 117r8
+20i9 i{integer} 21r17
+24i9 a{integer} 28r47
+25i13 b{integer} 29r47
+26i17 c{integer} 30r47
+27i21 d{integer} 31r47
+41i13 zgadnij_idx{integer} 45m21 50r16 55r50 85r59 96r67
+43i17 i{integer} 44r28 45r36
+54i21 i{integer} 55r63
+60i21 na_miejscu{integer} 63m25 67r24 73r24 74r24 105r55
+60i33 nie_na_miejscu{integer} 65m25 73r42 74r37 105r78
+77i29 i{integer} 78r40 85r92 96r100 106r49
+80i37 miejsca{integer} 86m45 86r56 105r45
+80i46 cyfry{integer} 97m53 97r62 105r70
+81a37 uzyte_z(boolean) 87m45 93r48
+81a46 uzyte_k(boolean) 88m45 95r56 98m53
+84i41 j{integer} 85r72 85r95 87r53 88r53
+92i41 j{integer} 93r56 96r80
+94i49 k{integer} 95r64 96r103 98r61
+121i13 pozostale{integer} 126m21 126r34 130r16 140r21
+122b13 czy_oszustwo{boolean} 131m17 134r16
+124i17 i{integer} 125r28
+
